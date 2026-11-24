@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-17T02:39:51.496Z",
+  "generated_at": "2026-11-24T04:28:09.301Z",
   "panels": 193,
-  "scored": 122,
-  "unscored": 71,
+  "scored": 120,
+  "unscored": 73,
   "pending": 70,
-  "not_operational": 13,
+  "not_operational": 17,
   "verified": 2,
   "score": {
-    "mean": 79.5,
-    "median": 81.9,
-    "max": 102.4,
+    "mean": 85.3,
+    "median": 86.8,
+    "max": 105.1,
     "distribution": {
-      "0-50": 1,
-      "50-75": 33,
-      "75-90": 81,
-      "90-100": 6,
+      "0-50": 0,
+      "50-75": 11,
+      "75-90": 69,
+      "90-100": 39,
       "100-125": 1
     }
   },
   "latency": {
-    "measured": 122,
+    "measured": 120,
     "fastest_ms": [
-      53,
-      210,
-      274,
-      282,
-      355
+      80,
+      97,
+      292,
+      429,
+      431
     ],
-    "mean_ms": 898
+    "mean_ms": 645
   },
   "platforms": {
     "YouTube": 191,

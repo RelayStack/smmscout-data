@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-17T02:39:51.496Z",
- "data_built_at": "2026-11-12T15:01:26.742Z",
- "data_measured_at": "2026-11-09",
+ "generated_at": "2026-11-24T04:28:09.301Z",
+ "data_built_at": "2026-11-23T14:05:41.893Z",
+ "data_measured_at": "2026-11-23",
  "count": 193,
  "formula": "https://smmscout.com/methodology/",
  "panels": [
@@ -21,7 +21,7 @@
     "Twitch"
    ],
    "services": 9950,
-   "response_ms": 1154,
+   "response_ms": 1178,
    "domain_age_years": 5.4,
    "price_floor": "$0.001",
    "payments": [
@@ -35,14 +35,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 79.4,
+   "score": 78.8,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -51,7 +51,7 @@
      "category": "transparency",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -68,16 +68,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1154ms",
+    "detail": "HTTP 200 in 1178ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -96,21 +96,21 @@
     "Telegram"
    ],
    "services": 9679,
-   "response_ms": 907,
+   "response_ms": 601,
    "domain_age_years": 5.6,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Bangladesh",
    "script": "PerfectPanel",
-   "score": 83.4,
+   "score": 91.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -119,16 +119,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-09-13",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 907ms",
+    "detail": "HTTP 200 in 601ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -149,7 +149,7 @@
     "Twitch"
    ],
    "services": 8000,
-   "response_ms": 1100,
+   "response_ms": 647,
    "domain_age_years": 6.3,
    "price_floor": null,
    "payments": [
@@ -160,19 +160,20 @@
     "Local gateways",
     "Crypto",
     "Western Union",
-    "Paytm"
+    "Paytm",
+    "USDT"
    ],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 82,
+   "score": 93.4,
    "risk_score": 35,
    "operational": true,
    "flags": [
@@ -181,7 +182,7 @@
      "category": "transparency",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -189,16 +190,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1100ms",
+    "detail": "HTTP 200 in 647ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -217,7 +218,7 @@
     "Telegram"
    ],
    "services": 8252,
-   "response_ms": 1568,
+   "response_ms": 933,
    "domain_age_years": 8,
    "price_floor": null,
    "payments": [
@@ -231,14 +232,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 70.6,
+   "score": 86.4,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -247,7 +248,7 @@
      "category": "transparency",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -264,16 +265,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1568ms",
+    "detail": "HTTP 200 in 933ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -292,30 +293,30 @@
     "Telegram"
    ],
    "services": 8088,
-   "response_ms": 1502,
+   "response_ms": 819,
    "domain_age_years": 5.3,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 67.7,
+   "score": 84.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1502ms",
+    "detail": "HTTP 200 in 819ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -336,7 +337,7 @@
     "Twitch"
    ],
    "services": 7891,
-   "response_ms": 1319,
+   "response_ms": 922,
    "domain_age_years": 7.8,
    "price_floor": null,
    "payments": [
@@ -350,14 +351,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.9,
+   "score": 88.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -374,9 +375,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1319ms",
+    "detail": "HTTP 200 in 922ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -395,21 +396,21 @@
     "Telegram"
    ],
    "services": 7308,
-   "response_ms": 785,
+   "response_ms": 446,
    "domain_age_years": 5.5,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Spanish market",
    "region": "Latin America",
    "script": "PerfectPanel",
-   "score": 85.7,
+   "score": 90.3,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -418,16 +419,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 785ms",
+    "detail": "HTTP 200 in 446ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -446,7 +447,7 @@
     "Telegram"
    ],
    "services": 181340,
-   "response_ms": 898,
+   "response_ms": 610,
    "domain_age_years": 7.2,
    "price_floor": null,
    "payments": [
@@ -459,14 +460,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.4,
+   "score": 93.6,
    "risk_score": 35,
    "operational": true,
    "flags": [
@@ -475,7 +476,7 @@
      "category": "claims",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -483,16 +484,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 898ms",
+    "detail": "HTTP 200 in 610ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -513,14 +514,14 @@
     "Twitch"
    ],
    "services": 7051,
-   "response_ms": 513,
+   "response_ms": 318,
    "domain_age_years": 9,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
@@ -536,11 +537,11 @@
      "category": "transparency",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
-     "text": "Liveness probe: homepage returned a server error (HTTP 503), measured 2026-11-09",
+     "text": "Liveness probe: homepage returned a server error (HTTP 503), measured 2026-11-23",
      "category": "stability",
      "severity": "warning",
      "date": "2026-09-13",
@@ -552,7 +553,7 @@
     "reason": "http-5xx",
     "detail": "HTTP 503",
     "http_status": 503,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -570,8 +571,8 @@
     "X",
     "Telegram"
    ],
-   "services": 79526,
-   "response_ms": 1023,
+   "services": 79857,
+   "response_ms": 601,
    "domain_age_years": 6.1,
    "price_floor": "$0.467",
    "payments": [
@@ -581,23 +582,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 81.4,
+   "score": 92,
    "risk_score": 10,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1023ms",
+    "detail": "HTTP 200 in 601ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -616,7 +617,7 @@
     "Telegram"
    ],
    "services": 6000,
-   "response_ms": 862,
+   "response_ms": 644,
    "domain_age_years": 6.2,
    "price_floor": null,
    "payments": [
@@ -627,14 +628,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.5,
+   "score": 90,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -643,16 +644,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 862ms",
+    "detail": "HTTP 200 in 644ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -671,21 +672,21 @@
     "Telegram"
    ],
    "services": 6745,
-   "response_ms": 739,
+   "response_ms": 521,
    "domain_age_years": 9.4,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Resellers",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 92.5,
+   "score": 96,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -694,16 +695,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 739ms",
+    "detail": "HTTP 200 in 521ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -722,21 +723,21 @@
     "Telegram"
    ],
    "services": 6199,
-   "response_ms": 820,
+   "response_ms": 720,
    "domain_age_years": 8.4,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 89,
+   "score": 91.5,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -745,16 +746,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 820ms",
+    "detail": "HTTP 200 in 720ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -773,7 +774,7 @@
     "Telegram"
    ],
    "services": 6089,
-   "response_ms": 886,
+   "response_ms": 684,
    "domain_age_years": 8.8,
    "price_floor": null,
    "payments": [
@@ -785,23 +786,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Drip-feed growth",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 87.8,
+   "score": 92.9,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 886ms",
+    "detail": "HTTP 200 in 684ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -820,7 +821,7 @@
     "Telegram"
    ],
    "services": 6048,
-   "response_ms": 991,
+   "response_ms": 537,
    "domain_age_years": 5.8,
    "price_floor": null,
    "payments": [
@@ -830,23 +831,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 80.6,
+   "score": 90.4,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 991ms",
+    "detail": "HTTP 200 in 537ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -865,7 +866,7 @@
     "Telegram"
    ],
    "services": 5924,
-   "response_ms": 904,
+   "response_ms": 740,
    "domain_age_years": 8.7,
    "price_floor": null,
    "payments": [
@@ -877,23 +878,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 87.2,
+   "score": 91.3,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 904ms",
+    "detail": "HTTP 200 in 740ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -912,7 +913,7 @@
     "Telegram"
    ],
    "services": 1000,
-   "response_ms": 1222,
+   "response_ms": 709,
    "domain_age_years": 5.7,
    "price_floor": null,
    "payments": [
@@ -926,23 +927,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 69.7,
+   "score": 82.5,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1222ms",
+    "detail": "HTTP 200 in 709ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -961,7 +962,7 @@
     "Telegram"
    ],
    "services": 7019,
-   "response_ms": 1229,
+   "response_ms": 721,
    "domain_age_years": 8,
    "price_floor": null,
    "payments": [
@@ -974,14 +975,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.6,
+   "score": 91.3,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -990,16 +991,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1229ms",
+    "detail": "HTTP 200 in 721ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1018,21 +1019,21 @@
     "Telegram"
    ],
    "services": 5819,
-   "response_ms": 1121,
+   "response_ms": 619,
    "domain_age_years": 8,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 80.8,
+   "score": 93.3,
    "risk_score": 75,
    "operational": true,
    "flags": [
@@ -1041,7 +1042,7 @@
      "category": "transparency",
      "severity": "critical",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -1049,7 +1050,7 @@
      "category": "transparency",
      "severity": "critical",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -1057,16 +1058,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1121ms",
+    "detail": "HTTP 200 in 619ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1085,21 +1086,21 @@
     "Telegram"
    ],
    "services": 5798,
-   "response_ms": 759,
+   "response_ms": 522,
    "domain_age_years": 9.4,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 91.6,
+   "score": 95.6,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -1108,16 +1109,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 759ms",
+    "detail": "HTTP 200 in 522ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1138,7 +1139,7 @@
     "Twitch"
    ],
    "services": 5798,
-   "response_ms": 1624,
+   "response_ms": 1422,
    "domain_age_years": 9.9,
    "price_floor": null,
    "payments": [
@@ -1152,14 +1153,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Resellers",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 73.1,
+   "score": 78.1,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -1168,16 +1169,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1624ms",
+    "detail": "HTTP 200 in 1422ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1196,7 +1197,7 @@
     "Telegram"
    ],
    "services": 5706,
-   "response_ms": 927,
+   "response_ms": 535,
    "domain_age_years": 7.2,
    "price_floor": null,
    "payments": [
@@ -1209,23 +1210,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.4,
+   "score": 92.6,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 927ms",
+    "detail": "HTTP 200 in 535ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1244,21 +1245,21 @@
     "Telegram"
    ],
    "services": 1500,
-   "response_ms": 736,
+   "response_ms": 619,
    "domain_age_years": 8,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.7,
+   "score": 89.6,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -1267,16 +1268,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 736ms",
+    "detail": "HTTP 200 in 619ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1295,7 +1296,7 @@
     "Telegram"
    ],
    "services": 5638,
-   "response_ms": 1083,
+   "response_ms": 936,
    "domain_age_years": 12.9,
    "price_floor": "$0.001",
    "payments": [
@@ -1314,15 +1315,15 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.1,
-   "risk_score": 20,
+   "score": 87.8,
+   "risk_score": 5,
    "operational": true,
    "flags": [
     {
@@ -1330,24 +1331,25 @@
      "category": "claims",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
-     "resolved": false
+     "resolvedDate": "2026-11-16",
+     "revalidatedOn": "2026-11-16",
+     "resolved": true
     },
     {
      "text": "Liveness probe: homepage returned a server error (HTTP 502), measured 2026-10-22",
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1083ms",
+    "detail": "HTTP 200 in 936ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1366,7 +1368,7 @@
     "Telegram"
    ],
    "services": 5601,
-   "response_ms": 1274,
+   "response_ms": 967,
    "domain_age_years": 7.6,
    "price_floor": null,
    "payments": [
@@ -1376,14 +1378,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 76.3,
+   "score": 83.9,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1392,16 +1394,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1274ms",
+    "detail": "HTTP 200 in 967ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1420,7 +1422,7 @@
     "Telegram"
    ],
    "services": 5501,
-   "response_ms": 993,
+   "response_ms": 850,
    "domain_age_years": 7.2,
    "price_floor": null,
    "payments": [
@@ -1429,14 +1431,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 82.6,
+   "score": 86.2,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1445,16 +1447,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 993ms",
+    "detail": "HTTP 200 in 850ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1473,7 +1475,7 @@
     "Telegram"
    ],
    "services": 5000,
-   "response_ms": 940,
+   "response_ms": 631,
    "domain_age_years": 10.3,
    "price_floor": "$0.001",
    "payments": [
@@ -1489,14 +1491,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 87.4,
+   "score": 95.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1505,7 +1507,7 @@
      "category": "transparency",
      "severity": "warning",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -1513,16 +1515,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 940ms",
+    "detail": "HTTP 200 in 631ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1541,21 +1543,21 @@
     "Telegram"
    ],
    "services": 5477,
-   "response_ms": 742,
+   "response_ms": 584,
    "domain_age_years": 5.8,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.6,
+   "score": 90.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1564,16 +1566,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 742ms",
+    "detail": "HTTP 200 in 584ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1592,21 +1594,21 @@
     "Telegram"
    ],
    "services": 5389,
-   "response_ms": 854,
+   "response_ms": 456,
    "domain_age_years": 11.1,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Speed",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 89.7,
+   "score": 96.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1633,7 +1635,7 @@
      "category": "stability",
      "severity": "info",
      "date": "2026-08-14",
-     "revalidatedOn": "2026-11-09",
+     "revalidatedOn": "2026-11-23",
      "resolved": false
     },
     {
@@ -1641,16 +1643,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 854ms",
+    "detail": "HTTP 200 in 456ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1669,30 +1671,30 @@
     "Telegram"
    ],
    "services": 5336,
-   "response_ms": 704,
+   "response_ms": 528,
    "domain_age_years": 7.4,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 90.1,
+   "score": 92.7,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 704ms",
+    "detail": "HTTP 200 in 528ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1711,21 +1713,21 @@
     "Telegram"
    ],
    "services": 5304,
-   "response_ms": 812,
+   "response_ms": 767,
    "domain_age_years": 7.7,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Instagram",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 87.8,
+   "score": 88.9,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1734,16 +1736,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 812ms",
+    "detail": "HTTP 200 in 767ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1762,30 +1764,30 @@
     "Telegram"
    ],
    "services": 5081,
-   "response_ms": 1075,
+   "response_ms": 594,
    "domain_age_years": 9.1,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "CIS",
    "script": "PerfectPanel",
-   "score": 83,
+   "score": 94.9,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1075ms",
+    "detail": "HTTP 200 in 594ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1804,21 +1806,21 @@
     "Telegram"
    ],
    "services": 5020,
-   "response_ms": 723,
+   "response_ms": 760,
    "domain_age_years": 6.3,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Speed",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 87.7,
+   "score": 86.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1827,16 +1829,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 723ms",
+    "detail": "HTTP 200 in 760ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1855,30 +1857,30 @@
     "Telegram"
    ],
    "services": 4957,
-   "response_ms": 1010,
+   "response_ms": 883,
    "domain_age_years": 6.1,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": null,
-   "score": 80.1,
+   "score": 83.3,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1010ms",
+    "detail": "HTTP 200 in 883ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1897,39 +1899,39 @@
     "Telegram"
    ],
    "services": 4954,
-   "response_ms": 1595,
+   "response_ms": 670,
    "domain_age_years": 7,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 67,
+   "score": 90.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
     {
-     "text": "Liveness probe: homepage returned a server error (HTTP 502), measured 2026-10-22",
+     "text": "Liveness probe: homepage refused the request (HTTP 404), measured 2026-11-16",
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1595ms",
+    "detail": "HTTP 200 in 670ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -1948,7 +1950,7 @@
     "Telegram"
    ],
    "services": 4929,
-   "response_ms": 887,
+   "response_ms": 692,
    "domain_age_years": 5.8,
    "price_floor": null,
    "payments": [
@@ -1960,14 +1962,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 82.7,
+   "score": 87.5,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -1976,16 +1978,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 887ms",
+    "detail": "HTTP 200 in 692ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2002,30 +2004,30 @@
     "Facebook"
    ],
    "services": 4919,
-   "response_ms": 737,
+   "response_ms": 517,
    "domain_age_years": 7.3,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "YouTube",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.4,
+   "score": 89.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 737ms",
+    "detail": "HTTP 200 in 517ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2043,31 +2045,31 @@
     "X",
     "Telegram"
    ],
-   "services": 6203,
-   "response_ms": 951,
+   "services": 6252,
+   "response_ms": 520,
    "domain_age_years": 6.8,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Bulk orders",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 83.4,
+   "score": 92.2,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 951ms",
+    "detail": "HTTP 200 in 520ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2086,30 +2088,30 @@
     "Telegram"
    ],
    "services": 4841,
-   "response_ms": 887,
+   "response_ms": 600,
    "domain_age_years": 6.2,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 83.3,
+   "score": 90.5,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 887ms",
+    "detail": "HTTP 200 in 600ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2128,7 +2130,7 @@
     "Telegram"
    ],
    "services": 1000,
-   "response_ms": 854,
+   "response_ms": 565,
    "domain_age_years": 5.7,
    "price_floor": "$0.3469",
    "payments": [
@@ -2141,23 +2143,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.9,
+   "score": 85.3,
    "risk_score": 10,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 854ms",
+    "detail": "HTTP 200 in 565ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2175,7 +2177,7 @@
     "X"
    ],
    "services": 4676,
-   "response_ms": 684,
+   "response_ms": 576,
    "domain_age_years": 9.8,
    "price_floor": null,
    "payments": [
@@ -2189,23 +2191,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "YouTube",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 92.1,
+   "score": 94.2,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 684ms",
+    "detail": "HTTP 200 in 576ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2224,7 +2226,7 @@
     "Telegram"
    ],
    "services": 12000,
-   "response_ms": 982,
+   "response_ms": 588,
    "domain_age_years": 19.7,
    "price_floor": null,
    "payments": [
@@ -2242,14 +2244,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Providers",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 88,
+   "score": 97.5,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -2258,16 +2260,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 982ms",
+    "detail": "HTTP 200 in 588ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2286,30 +2288,30 @@
     "Telegram"
    ],
    "services": 4455,
-   "response_ms": 858,
+   "response_ms": 665,
    "domain_age_years": 8.3,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 87,
+   "score": 91.8,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 858ms",
+    "detail": "HTTP 200 in 665ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2327,8 +2329,8 @@
     "X",
     "Telegram"
    ],
-   "services": 5897,
-   "response_ms": 896,
+   "services": 5958,
+   "response_ms": 547,
    "domain_age_years": 12.7,
    "price_floor": null,
    "payments": [
@@ -2341,14 +2343,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 88.9,
+   "score": 96.4,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -2357,16 +2359,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 896ms",
+    "detail": "HTTP 200 in 547ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2385,21 +2387,21 @@
     "Telegram"
    ],
    "services": 4284,
-   "response_ms": 784,
+   "response_ms": 429,
    "domain_age_years": 6.2,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 85.6,
+   "score": 90.2,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -2408,16 +2410,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 784ms",
+    "detail": "HTTP 200 in 429ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2436,7 +2438,7 @@
     "Telegram"
    ],
    "services": 4272,
-   "response_ms": 1183,
+   "response_ms": 613,
    "domain_age_years": 7.4,
    "price_floor": null,
    "payments": [
@@ -2447,23 +2449,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "API resellers",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 77.5,
+   "score": 91.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1183ms",
+    "detail": "HTTP 200 in 613ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2482,30 +2484,30 @@
     "Telegram"
    ],
    "services": 4265,
-   "response_ms": 906,
+   "response_ms": 596,
    "domain_age_years": 6,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Spanish market",
    "region": "Latin America",
    "script": "PerfectPanel",
-   "score": 82.1,
+   "score": 89.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 906ms",
+    "detail": "HTTP 200 in 596ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2524,21 +2526,21 @@
     "Telegram"
    ],
    "services": 4213,
-   "response_ms": 842,
+   "response_ms": 574,
    "domain_age_years": 6.4,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.4,
+   "score": 90.5,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -2547,16 +2549,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 842ms",
+    "detail": "HTTP 200 in 574ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2575,30 +2577,30 @@
     "Telegram"
    ],
    "services": 2019,
-   "response_ms": 981,
+   "response_ms": 676,
    "domain_age_years": 6.1,
    "price_floor": null,
    "payments": [],
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.4,
+   "score": 86,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 981ms",
+    "detail": "HTTP 200 in 676ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2617,7 +2619,7 @@
     "Telegram"
    ],
    "services": 4169,
-   "response_ms": 908,
+   "response_ms": 681,
    "domain_age_years": 7.9,
    "price_floor": null,
    "payments": [
@@ -2626,14 +2628,14 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 85,
+   "score": 90.7,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -2642,16 +2644,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 908ms",
+    "detail": "HTTP 200 in 681ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2675,7 +2677,7 @@
     "Threads"
    ],
    "services": 4983,
-   "response_ms": 862,
+   "response_ms": 828,
    "domain_age_years": 9,
    "price_floor": "from $0.001 per 1k",
    "payments": [
@@ -2689,23 +2691,23 @@
    "refill": true,
    "api": true,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 90.6,
+   "score": 91.5,
    "risk_score": 5,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 862ms",
+    "detail": "HTTP 200 in 828ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2725,7 +2727,7 @@
     "Spotify"
    ],
    "services": 8700,
-   "response_ms": 710,
+   "response_ms": 552,
    "domain_age_years": 1.5,
    "price_floor": "from $0.01 per 1k",
    "payments": [
@@ -2735,23 +2737,23 @@
    "refill": true,
    "api": true,
    "verified": true,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": "featured",
    "owned": true,
    "data_quality": "full",
    "focus": "AI-safe growth",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 102.4,
+   "score": 105.1,
    "risk_score": 5,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 710ms",
+    "detail": "HTTP 200 in 552ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2776,7 +2778,7 @@
     "Snapchat"
    ],
    "services": 656,
-   "response_ms": 274,
+   "response_ms": 91,
    "domain_age_years": 1.2,
    "price_floor": "$0.10",
    "payments": [
@@ -2796,35 +2798,26 @@
    "focus": "Provider / wholesale",
    "region": "Global",
    "script": null,
-   "score": 97.7,
-   "risk_score": 5,
-   "operational": true,
+   "score": null,
+   "risk_score": 20,
+   "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: homepage blocked the crawler (bot wall) (HTTP 403), measured 2026-11-02",
+     "text": "Liveness probe: homepage blocked the crawler (bot wall) (HTTP 403), measured 2026-11-23",
      "category": "stability",
      "severity": "warning",
      "date": "2026-09-14",
-     "resolvedDate": "2026-11-03",
-     "resolved": true
+     "resolved": false
     }
    ],
    "liveness": {
-    "state": "ok",
-    "reason": "http-ok",
-    "detail": "HTTP 200 in 274ms (measured from the Cloudflare edge)",
-    "http_status": 200,
-    "checked_at": "2026-11-03"
-   },
-   "unconfirmed_failure": {
     "state": "degraded",
     "reason": "blocked",
     "detail": "HTTP 403",
     "http_status": 403,
-    "checked_at": "2026-11-09",
-    "cycles": 1,
-    "of": 4
+    "checked_at": "2026-11-23"
    },
+   "unconfirmed_failure": null,
    "client_only_block": null
   },
   {
@@ -2848,7 +2841,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -2860,7 +2853,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -2872,7 +2865,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2891,14 +2884,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 895,
+   "response_ms": 1200,
    "domain_age_years": 5.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -2912,9 +2905,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 895ms",
+    "detail": "HTTP 200 in 1200ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2933,14 +2926,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 898,
+   "response_ms": 494,
    "domain_age_years": 0.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -2954,9 +2947,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 898ms",
+    "detail": "HTTP 200 in 494ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -2975,14 +2968,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 800,
+   "response_ms": 577,
    "domain_age_years": 8.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -2996,9 +2989,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 800ms",
+    "detail": "HTTP 200 in 577ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3017,14 +3010,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1198,
+   "response_ms": 604,
    "domain_age_years": 4.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3038,9 +3031,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1198ms",
+    "detail": "HTTP 200 in 604ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3066,7 +3059,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3078,7 +3071,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-10-01",
@@ -3090,7 +3083,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3109,7 +3102,7 @@
     "Telegram"
    ],
    "services": 2836,
-   "response_ms": 735,
+   "response_ms": 610,
    "domain_age_years": 5.9,
    "price_floor": null,
    "payments": [
@@ -3120,14 +3113,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Regional",
    "region": "Africa",
    "script": "PerfectPanel",
-   "score": 85.1,
+   "score": 88.2,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -3136,16 +3129,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 735ms",
+    "detail": "HTTP 200 in 610ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3171,7 +3164,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3183,7 +3176,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -3195,7 +3188,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3214,7 +3207,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 729,
+   "response_ms": 655,
    "domain_age_years": 6.6,
    "price_floor": null,
    "payments": [
@@ -3223,7 +3216,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3239,16 +3232,16 @@
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 729ms",
+    "detail": "HTTP 200 in 655ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3267,14 +3260,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 846,
+   "response_ms": 447,
    "domain_age_years": 3.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3288,9 +3281,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 846ms",
+    "detail": "HTTP 200 in 447ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3309,14 +3302,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 2279,
+   "response_ms": 2473,
    "domain_age_years": 2,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3330,9 +3323,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 2279ms",
+    "detail": "HTTP 200 in 2473ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3351,7 +3344,7 @@
     "Telegram"
    ],
    "services": 829,
-   "response_ms": 1024,
+   "response_ms": 525,
    "domain_age_years": 4.6,
    "price_floor": null,
    "payments": [
@@ -3363,14 +3356,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 71.9,
+   "score": 82.5,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -3379,16 +3372,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1024ms",
+    "detail": "HTTP 200 in 525ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3414,7 +3407,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3426,7 +3419,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-21",
@@ -3438,7 +3431,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3457,30 +3450,30 @@
     "Telegram"
    ],
    "services": 567,
-   "response_ms": 764,
+   "response_ms": 561,
    "domain_age_years": 5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Creators",
    "region": "Brazil",
    "script": "PerfectPanel",
-   "score": 78.2,
+   "score": 82.3,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 764ms",
+    "detail": "HTTP 200 in 561ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3499,14 +3492,14 @@
     "Telegram"
    ],
    "services": 916,
-   "response_ms": 210,
+   "response_ms": 485,
    "domain_age_years": 5.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
@@ -3522,16 +3515,16 @@
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 949ms",
+    "detail": "HTTP 200 in 485ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3550,14 +3543,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 822,
+   "response_ms": 784,
    "domain_age_years": 1.9,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3573,16 +3566,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 822ms",
+    "detail": "HTTP 200 in 784ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3601,14 +3594,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 204,
+   "response_ms": 597,
    "domain_age_years": 0.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3624,16 +3617,16 @@
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 204ms",
+    "detail": "HTTP 200 in 597ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3659,7 +3652,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3671,7 +3664,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -3683,7 +3676,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3702,14 +3695,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 767,
+   "response_ms": 480,
    "domain_age_years": 3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3723,9 +3716,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 767ms",
+    "detail": "HTTP 200 in 480ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3751,7 +3744,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3763,7 +3756,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -3775,7 +3768,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3794,7 +3787,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 975,
+   "response_ms": 536,
    "domain_age_years": 1.8,
    "price_floor": null,
    "payments": [
@@ -3803,7 +3796,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3819,16 +3812,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 975ms",
+    "detail": "HTTP 200 in 536ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3847,14 +3840,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 828,
+   "response_ms": 539,
    "domain_age_years": 6.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3870,16 +3863,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 828ms",
+    "detail": "HTTP 200 in 539ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3898,14 +3891,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 222,
+   "response_ms": 139,
    "domain_age_years": 1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3919,9 +3912,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 222ms",
+    "detail": "HTTP 200 in 139ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3940,7 +3933,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 868,
+   "response_ms": 590,
    "domain_age_years": 2.8,
    "price_floor": null,
    "payments": [
@@ -3950,7 +3943,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -3964,9 +3957,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 868ms",
+    "detail": "HTTP 200 in 590ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -3992,7 +3985,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4004,7 +3997,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: homepage refused the request (HTTP 404), measured 2026-11-09",
+     "text": "Liveness probe: homepage refused the request (HTTP 404), measured 2026-11-23",
      "category": "stability",
      "severity": "warning",
      "date": "2026-09-13",
@@ -4016,7 +4009,7 @@
     "reason": "http-4xx",
     "detail": "HTTP 404",
     "http_status": 404,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4035,14 +4028,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 192,
+   "response_ms": 194,
    "domain_age_years": 5.7,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4056,9 +4049,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 192ms",
+    "detail": "HTTP 200 in 194ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4077,7 +4070,7 @@
     "Telegram"
    ],
    "services": 1197,
-   "response_ms": 923,
+   "response_ms": 633,
    "domain_age_years": 6.8,
    "price_floor": null,
    "payments": [
@@ -4086,14 +4079,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 79.6,
+   "score": 86.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -4102,16 +4095,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 923ms",
+    "detail": "HTTP 200 in 633ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4130,7 +4123,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 882,
+   "response_ms": 609,
    "domain_age_years": 8.7,
    "price_floor": null,
    "payments": [
@@ -4139,7 +4132,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4155,16 +4148,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 882ms",
+    "detail": "HTTP 200 in 609ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4183,7 +4176,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1138,
+   "response_ms": 1005,
    "domain_age_years": 5.5,
    "price_floor": null,
    "payments": [
@@ -4192,7 +4185,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4208,16 +4201,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1138ms",
+    "detail": "HTTP 200 in 1005ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4243,7 +4236,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4255,7 +4248,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: domain resolves to a local/parked address (A record 127.0.0.1), measured 2026-11-09",
+     "text": "Liveness probe: domain resolves to a local/parked address (A record 127.0.0.1), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -4267,7 +4260,7 @@
     "reason": "parked",
     "detail": "A record 127.0.0.1",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4286,14 +4279,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 240,
+   "response_ms": 5339,
    "domain_age_years": 0.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4309,18 +4302,26 @@
      "category": "stability",
      "severity": "critical",
      "date": "2026-10-11",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-22",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 240ms",
+    "detail": "HTTP 200 in 5339ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-22"
    },
-   "unconfirmed_failure": null,
+   "unconfirmed_failure": {
+    "state": "degraded",
+    "reason": "dns-unreachable",
+    "detail": "no A record from any resolver (sources: {\"system\":0,\"cloudflare\":2,\"google\":2})",
+    "http_status": null,
+    "checked_at": "2026-11-23",
+    "cycles": 1,
+    "of": 2
+   },
    "client_only_block": null
   },
   {
@@ -4337,7 +4338,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 988,
+   "response_ms": 659,
    "domain_age_years": 3.6,
    "price_floor": null,
    "payments": [
@@ -4348,7 +4349,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4364,16 +4365,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-18",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 988ms",
+    "detail": "HTTP 200 in 659ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4399,7 +4400,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4411,7 +4412,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -4423,7 +4424,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4449,7 +4450,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4461,7 +4462,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -4473,7 +4474,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4492,14 +4493,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 327,
+   "response_ms": 270,
    "domain_age_years": 7.9,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4513,9 +4514,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 327ms",
+    "detail": "HTTP 200 in 270ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4534,14 +4535,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 807,
+   "response_ms": 552,
    "domain_age_years": 2.7,
    "price_floor": "$0.5",
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4555,9 +4556,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 807ms",
+    "detail": "HTTP 200 in 552ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4576,7 +4577,7 @@
     "Telegram"
    ],
    "services": 10309,
-   "response_ms": 454,
+   "response_ms": null,
    "domain_age_years": 0.3,
    "price_floor": null,
    "payments": [
@@ -4587,23 +4588,31 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Traffic",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 70.8,
-   "risk_score": 30,
-   "operational": true,
-   "flags": [],
+   "score": null,
+   "risk_score": 45,
+   "operational": false,
+   "flags": [
+    {
+     "text": "Liveness probe: homepage did not respond (connection/TLS failure) (fetch failed: CERT_HAS_EXPIRED), measured 2026-11-23",
+     "category": "stability",
+     "severity": "warning",
+     "date": "2026-11-22",
+     "resolved": false
+    }
+   ],
    "liveness": {
-    "state": "ok",
-    "reason": "http-ok",
-    "detail": "HTTP 200 in 454ms",
-    "http_status": 200,
-    "checked_at": "2026-11-09"
+    "state": "degraded",
+    "reason": "unreachable",
+    "detail": "fetch failed: CERT_HAS_EXPIRED",
+    "http_status": null,
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4622,7 +4631,7 @@
     "Telegram"
    ],
    "services": 500,
-   "response_ms": 918,
+   "response_ms": 1110,
    "domain_age_years": 2.6,
    "price_floor": null,
    "payments": [
@@ -4633,23 +4642,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Trending",
    "region": "Global",
    "script": null,
-   "score": 67.6,
+   "score": 62.8,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 918ms",
+    "detail": "HTTP 200 in 1110ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4668,7 +4677,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 821,
+   "response_ms": 685,
    "domain_age_years": 3.1,
    "price_floor": null,
    "payments": [
@@ -4678,7 +4687,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4692,9 +4701,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 821ms",
+    "detail": "HTTP 200 in 685ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4713,21 +4722,21 @@
     "Telegram"
    ],
    "services": 3199,
-   "response_ms": 900,
+   "response_ms": 694,
    "domain_age_years": 7.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Resellers",
    "region": "Turkey",
    "script": "PerfectPanel",
-   "score": 83.6,
+   "score": 88.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -4736,16 +4745,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 900ms",
+    "detail": "HTTP 200 in 694ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4771,7 +4780,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4783,7 +4792,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: domain resolves to a local/parked address (A record 127.0.0.1), measured 2026-11-09",
+     "text": "Liveness probe: domain resolves to a local/parked address (A record 127.0.0.1), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -4795,7 +4804,7 @@
     "reason": "parked",
     "detail": "A record 127.0.0.1",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4814,7 +4823,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1481,
+   "response_ms": 1501,
    "domain_age_years": 1.6,
    "price_floor": null,
    "payments": [
@@ -4824,7 +4833,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4838,9 +4847,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1481ms",
+    "detail": "HTTP 200 in 1501ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4858,8 +4867,8 @@
     "X",
     "Telegram"
    ],
-   "services": 8125,
-   "response_ms": 853,
+   "services": 8225,
+   "response_ms": 548,
    "domain_age_years": 4.4,
    "price_floor": null,
    "payments": [
@@ -4872,14 +4881,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 82,
+   "score": 88.4,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -4888,16 +4897,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 853ms",
+    "detail": "HTTP 200 in 548ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4923,7 +4932,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4935,7 +4944,7 @@
    "operational": false,
    "flags": [
     {
-     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-09",
+     "text": "Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-23",
      "category": "stability",
      "severity": "critical",
      "date": "2026-09-13",
@@ -4947,7 +4956,7 @@
     "reason": "nxdomain",
     "detail": "NXDOMAIN on the host resolver + DoH",
     "http_status": null,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -4966,14 +4975,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 728,
+   "response_ms": 578,
    "domain_age_years": 3.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -4989,16 +4998,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 728ms",
+    "detail": "HTTP 200 in 578ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5017,14 +5026,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1111,
+   "response_ms": 637,
    "domain_age_years": 2.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -5038,9 +5047,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1111ms",
+    "detail": "HTTP 200 in 637ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5059,14 +5068,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 953,
+   "response_ms": 582,
    "domain_age_years": 9,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -5080,9 +5089,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 953ms",
+    "detail": "HTTP 200 in 582ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5100,8 +5109,8 @@
     "X",
     "Telegram"
    ],
-   "services": 10309,
-   "response_ms": 355,
+   "services": 6115,
+   "response_ms": 551,
    "domain_age_years": 3,
    "price_floor": null,
    "payments": [
@@ -5111,23 +5120,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.8,
+   "score": 83.8,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 355ms",
+    "detail": "HTTP 200 in 551ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5146,7 +5155,7 @@
     "Telegram"
    ],
    "services": 1832,
-   "response_ms": 832,
+   "response_ms": 502,
    "domain_age_years": 4.8,
    "price_floor": null,
    "payments": [
@@ -5160,14 +5169,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 79.3,
+   "score": 85.1,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -5176,16 +5185,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 832ms",
+    "detail": "HTTP 200 in 502ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5203,8 +5212,8 @@
     "X",
     "Telegram"
    ],
-   "services": 20118,
-   "response_ms": 53,
+   "services": 20383,
+   "response_ms": 80,
    "domain_age_years": 3.3,
    "price_floor": null,
    "payments": [
@@ -5218,7 +5227,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
@@ -5232,9 +5241,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 53ms",
+    "detail": "HTTP 200 in 80ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5253,7 +5262,7 @@
     "Telegram"
    ],
    "services": 39403,
-   "response_ms": 1145,
+   "response_ms": 631,
    "domain_age_years": 1.2,
    "price_floor": null,
    "payments": [
@@ -5267,14 +5276,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 63.7,
+   "score": 76.6,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -5283,16 +5292,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1145ms",
+    "detail": "HTTP 200 in 631ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5311,7 +5320,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 429,
+   "response_ms": 556,
    "domain_age_years": 10.3,
    "price_floor": null,
    "payments": [
@@ -5322,7 +5331,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -5336,9 +5345,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 429ms",
+    "detail": "HTTP 200 in 556ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5357,7 +5366,7 @@
     "Telegram"
    ],
    "services": 7825,
-   "response_ms": 782,
+   "response_ms": 694,
    "domain_age_years": 4.6,
    "price_floor": null,
    "payments": [
@@ -5366,23 +5375,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 84.1,
+   "score": 86.3,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 782ms",
+    "detail": "HTTP 200 in 694ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5401,7 +5410,7 @@
     "Telegram"
    ],
    "services": 1600,
-   "response_ms": 1231,
+   "response_ms": 730,
    "domain_age_years": 12.8,
    "price_floor": null,
    "payments": [
@@ -5413,14 +5422,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 77,
+   "score": 89.5,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -5429,16 +5438,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1231ms",
+    "detail": "HTTP 200 in 730ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5457,7 +5466,7 @@
     "Telegram"
    ],
    "services": 1792,
-   "response_ms": 733,
+   "response_ms": 520,
    "domain_age_years": 12.8,
    "price_floor": null,
    "payments": [
@@ -5467,23 +5476,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 89.7,
+   "score": 93.1,
    "risk_score": 15,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 733ms",
+    "detail": "HTTP 200 in 520ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5502,7 +5511,7 @@
     "Telegram"
    ],
    "services": 5000,
-   "response_ms": 917,
+   "response_ms": 596,
    "domain_age_years": 3.8,
    "price_floor": null,
    "payments": [
@@ -5514,14 +5523,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 77.6,
+   "score": 85.5,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -5530,16 +5539,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 917ms",
+    "detail": "HTTP 200 in 596ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5557,8 +5566,8 @@
     "X",
     "Telegram"
    ],
-   "services": 562,
-   "response_ms": 916,
+   "services": 596,
+   "response_ms": 669,
    "domain_age_years": 3.6,
    "price_floor": null,
    "payments": [
@@ -5573,23 +5582,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "India",
    "script": null,
-   "score": 71.1,
+   "score": 77.4,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 916ms",
+    "detail": "HTTP 200 in 669ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5608,7 +5617,7 @@
     "Telegram"
    ],
    "services": 1000,
-   "response_ms": 1039,
+   "response_ms": 651,
    "domain_age_years": 6.4,
    "price_floor": null,
    "payments": [
@@ -5622,14 +5631,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 75.5,
+   "score": 85.2,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -5638,16 +5647,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1039ms",
+    "detail": "HTTP 200 in 651ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5665,8 +5674,8 @@
     "X",
     "Telegram"
    ],
-   "services": 2275,
-   "response_ms": 895,
+   "services": 2138,
+   "response_ms": 634,
    "domain_age_years": 9.2,
    "price_floor": null,
    "payments": [
@@ -5675,14 +5684,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 85.4,
+   "score": 91.8,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -5691,16 +5700,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 895ms",
+    "detail": "HTTP 200 in 634ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5719,21 +5728,21 @@
     "Telegram"
    ],
    "services": 5000,
-   "response_ms": 857,
+   "response_ms": 441,
    "domain_age_years": 5.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 83.4,
+   "score": 89.9,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -5742,16 +5751,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 857ms",
+    "detail": "HTTP 200 in 441ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5770,21 +5779,21 @@
     "Telegram"
    ],
    "services": 3681,
-   "response_ms": 776,
+   "response_ms": 431,
    "domain_age_years": 8.6,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Turkey",
    "script": null,
-   "score": 88.9,
+   "score": 93.3,
    "risk_score": 15,
    "operational": true,
    "flags": [
@@ -5793,16 +5802,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 776ms",
+    "detail": "HTTP 200 in 431ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5821,14 +5830,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1028,
+   "response_ms": 665,
    "domain_age_years": 3.4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -5842,9 +5851,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1028ms",
+    "detail": "HTTP 200 in 665ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5863,21 +5872,21 @@
     "Telegram"
    ],
    "services": 5855,
-   "response_ms": 837,
+   "response_ms": 444,
    "domain_age_years": 2.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 77.1,
+   "score": 83,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -5886,16 +5895,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 837ms",
+    "detail": "HTTP 200 in 444ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5914,30 +5923,30 @@
     "Telegram"
    ],
    "services": 3923,
-   "response_ms": 849,
+   "response_ms": 625,
    "domain_age_years": 2.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "Bulk reseller",
    "region": "Global",
    "script": null,
-   "score": 73.2,
+   "score": 78.8,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 849ms",
+    "detail": "HTTP 200 in 625ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -5956,7 +5965,7 @@
     "Telegram"
    ],
    "services": 9446,
-   "response_ms": 843,
+   "response_ms": 732,
    "domain_age_years": 4.5,
    "price_floor": null,
    "payments": [
@@ -5969,14 +5978,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 82.8,
+   "score": 85.5,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -5985,16 +5994,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 843ms",
+    "detail": "HTTP 200 in 732ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6013,30 +6022,30 @@
     "Telegram"
    ],
    "services": 6771,
-   "response_ms": 796,
+   "response_ms": 600,
    "domain_age_years": 3.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 81.4,
+   "score": 86.3,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 796ms",
+    "detail": "HTTP 200 in 600ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6055,14 +6064,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 895,
+   "response_ms": 552,
    "domain_age_years": 4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6076,9 +6085,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 895ms",
+    "detail": "HTTP 200 in 552ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6097,7 +6106,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 909,
+   "response_ms": 571,
    "domain_age_years": 9,
    "price_floor": null,
    "payments": [
@@ -6111,7 +6120,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6127,16 +6136,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 909ms",
+    "detail": "HTTP 200 in 571ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6155,14 +6164,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1424,
+   "response_ms": 843,
    "domain_age_years": 4.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6176,9 +6185,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1424ms",
+    "detail": "HTTP 200 in 843ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6194,30 +6203,30 @@
     "TikTok"
    ],
    "services": 5280,
-   "response_ms": 717,
+   "response_ms": 635,
    "domain_age_years": 5.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "YouTube",
    "region": "Global",
    "script": null,
-   "score": 82,
+   "score": 84,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 717ms",
+    "detail": "HTTP 200 in 635ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6232,7 +6241,7 @@
     "YouTube"
    ],
    "services": null,
-   "response_ms": 952,
+   "response_ms": 648,
    "domain_age_years": 3.9,
    "price_floor": null,
    "payments": [
@@ -6242,7 +6251,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6258,16 +6267,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 952ms",
+    "detail": "HTTP 200 in 648ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6281,7 +6290,7 @@
     "YouTube"
    ],
    "services": null,
-   "response_ms": 590,
+   "response_ms": 196,
    "domain_age_years": 5.6,
    "price_floor": null,
    "payments": [
@@ -6292,7 +6301,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6306,9 +6315,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 590ms",
+    "detail": "HTTP 200 in 196ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6327,7 +6336,7 @@
     "Telegram"
    ],
    "services": 12412,
-   "response_ms": 1151,
+   "response_ms": 720,
    "domain_age_years": 3.6,
    "price_floor": null,
    "payments": [
@@ -6338,23 +6347,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 72.8,
+   "score": 83.6,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1151ms",
+    "detail": "HTTP 200 in 720ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6373,7 +6382,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1782,
+   "response_ms": 1443,
    "domain_age_years": 5.6,
    "price_floor": null,
    "payments": [
@@ -6384,7 +6393,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6400,16 +6409,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-09-13",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1782ms",
+    "detail": "HTTP 200 in 1443ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6428,30 +6437,30 @@
     "Telegram"
    ],
    "services": 984,
-   "response_ms": 1005,
+   "response_ms": 696,
    "domain_age_years": 3.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "MENA",
    "script": null,
-   "score": 70.1,
+   "score": 77.8,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1005ms",
+    "detail": "HTTP 200 in 696ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6470,17 +6479,20 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 922,
+   "response_ms": 725,
    "domain_age_years": 3.9,
    "price_floor": null,
    "payments": [
     "Payeer",
-    "Cards"
+    "Cards",
+    "Paytm",
+    "USDT",
+    "Crypto"
    ],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6494,9 +6506,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 922ms",
+    "detail": "HTTP 200 in 725ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6517,7 +6529,7 @@
     "Twitch"
    ],
    "services": 6361,
-   "response_ms": 760,
+   "response_ms": 778,
    "domain_age_years": 1.9,
    "price_floor": null,
    "payments": [
@@ -6527,23 +6539,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.4,
+   "score": 77.9,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 760ms",
+    "detail": "HTTP 200 in 778ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6561,30 +6573,30 @@
     "Telegram"
    ],
    "services": 577,
-   "response_ms": 769,
+   "response_ms": 432,
    "domain_age_years": 1.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 66,
+   "score": 70.2,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 769ms",
+    "detail": "HTTP 200 in 432ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6607,7 +6619,7 @@
     "SoundCloud"
    ],
    "services": 5952,
-   "response_ms": 882,
+   "response_ms": 637,
    "domain_age_years": 1.8,
    "price_floor": null,
    "payments": [
@@ -6616,23 +6628,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 74.7,
+   "score": 80.8,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 882ms",
+    "detail": "HTTP 200 in 637ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6651,14 +6663,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 946,
+   "response_ms": 701,
    "domain_age_years": 2.6,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6672,9 +6684,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 946ms",
+    "detail": "HTTP 200 in 701ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6702,7 +6714,7 @@
     "Threads"
    ],
    "services": 4360,
-   "response_ms": 884,
+   "response_ms": 640,
    "domain_age_years": 2.8,
    "price_floor": null,
    "payments": [
@@ -6711,23 +6723,32 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 77.6,
+   "score": 83.7,
    "risk_score": 25,
    "operational": true,
-   "flags": [],
+   "flags": [
+    {
+     "text": "Liveness probe: homepage refused the request (HTTP 402), measured 2026-11-16",
+     "category": "stability",
+     "severity": "warning",
+     "date": "2026-11-16",
+     "resolvedDate": "2026-11-23",
+     "resolved": true
+    }
+   ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 884ms",
+    "detail": "HTTP 200 in 640ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6754,7 +6775,7 @@
     "Threads"
    ],
    "services": 1886,
-   "response_ms": 908,
+   "response_ms": 924,
    "domain_age_years": 5.8,
    "price_floor": null,
    "payments": [
@@ -6765,23 +6786,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "RentalPanel",
-   "score": 82,
+   "score": 81.6,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 908ms",
+    "detail": "HTTP 200 in 924ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6803,14 +6824,14 @@
     "SoundCloud"
    ],
    "services": null,
-   "response_ms": 1151,
+   "response_ms": 533,
    "domain_age_years": 9.4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6824,9 +6845,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1151ms",
+    "detail": "HTTP 200 in 533ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6852,7 +6873,7 @@
     "Threads"
    ],
    "services": 634,
-   "response_ms": 1047,
+   "response_ms": 588,
    "domain_age_years": 3.5,
    "price_floor": null,
    "payments": [
@@ -6862,23 +6883,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 70.4,
+   "score": 81.5,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1047ms",
+    "detail": "HTTP 200 in 588ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6900,7 +6921,7 @@
     "Snapchat"
    ],
    "services": null,
-   "response_ms": 832,
+   "response_ms": 549,
    "domain_age_years": 0.5,
    "price_floor": null,
    "payments": [
@@ -6909,7 +6930,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6923,9 +6944,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 832ms",
+    "detail": "HTTP 200 in 549ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6941,14 +6962,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 713,
+   "response_ms": 544,
    "domain_age_years": 1.9,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -6962,9 +6983,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 713ms",
+    "detail": "HTTP 200 in 544ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -6991,7 +7012,7 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 1000,
+   "response_ms": 674,
    "domain_age_years": 0.6,
    "price_floor": null,
    "payments": [
@@ -7003,7 +7024,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7017,9 +7038,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1000ms",
+    "detail": "HTTP 200 in 674ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7046,30 +7067,30 @@
     "Threads"
    ],
    "services": 4497,
-   "response_ms": 1271,
+   "response_ms": 685,
    "domain_age_years": 2.9,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 68.3,
+   "score": 83,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1271ms",
+    "detail": "HTTP 200 in 685ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7094,30 +7115,30 @@
     "Threads"
    ],
    "services": 1192,
-   "response_ms": 898,
+   "response_ms": 756,
    "domain_age_years": 2.6,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 73,
+   "score": 76.6,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 898ms",
+    "detail": "HTTP 200 in 756ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7143,7 +7164,7 @@
     "Snapchat"
    ],
    "services": 1500,
-   "response_ms": 400,
+   "response_ms": 292,
    "domain_age_years": 1.1,
    "price_floor": null,
    "payments": [
@@ -7156,7 +7177,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
@@ -7170,9 +7191,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 400ms",
+    "detail": "HTTP 200 in 292ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7198,14 +7219,14 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 1011,
+   "response_ms": 742,
    "domain_age_years": 1.6,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7219,9 +7240,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1011ms",
+    "detail": "HTTP 200 in 742ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7249,7 +7270,7 @@
     "Threads"
    ],
    "services": 1000,
-   "response_ms": 909,
+   "response_ms": 522,
    "domain_age_years": 6.9,
    "price_floor": null,
    "payments": [
@@ -7258,23 +7279,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 82.1,
+   "score": 89.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 909ms",
+    "detail": "HTTP 200 in 522ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7298,14 +7319,14 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 893,
+   "response_ms": 608,
    "domain_age_years": 2.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7319,9 +7340,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 893ms",
+    "detail": "HTTP 200 in 608ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7340,14 +7361,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 867,
+   "response_ms": 572,
    "domain_age_years": null,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7361,9 +7382,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 867ms",
+    "detail": "HTTP 200 in 572ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7387,30 +7408,30 @@
     "Threads"
    ],
    "services": 2023,
-   "response_ms": 677,
+   "response_ms": 480,
    "domain_age_years": null,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 64,
+   "score": 65.9,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 677ms",
+    "detail": "HTTP 200 in 480ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7436,30 +7457,30 @@
     "SoundCloud"
    ],
    "services": 4170,
-   "response_ms": 678,
+   "response_ms": 447,
    "domain_age_years": null,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 65.9,
+   "score": 67.9,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 678ms",
+    "detail": "HTTP 200 in 447ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7481,14 +7502,14 @@
     "Discord"
    ],
    "services": null,
-   "response_ms": 1108,
+   "response_ms": 714,
    "domain_age_years": 4.7,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7502,9 +7523,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1108ms",
+    "detail": "HTTP 200 in 714ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7525,30 +7546,30 @@
     "LinkedIn"
    ],
    "services": 1641,
-   "response_ms": 954,
+   "response_ms": 592,
    "domain_age_years": 4.7,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 78.3,
+   "score": 87.1,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 954ms",
+    "detail": "HTTP 200 in 592ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7567,14 +7588,16 @@
     "Pinterest"
    ],
    "services": null,
-   "response_ms": 727,
+   "response_ms": 203,
    "domain_age_years": 2.1,
    "price_floor": null,
-   "payments": [],
+   "payments": [
+    "PIX"
+   ],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7588,9 +7611,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 727ms",
+    "detail": "HTTP 200 in 203ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7608,30 +7631,30 @@
     "Telegram"
    ],
    "services": 2432,
-   "response_ms": 804,
+   "response_ms": 530,
    "domain_age_years": 1.7,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 70,
+   "score": 75.1,
    "risk_score": 30,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 804ms",
+    "detail": "HTTP 200 in 530ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7650,14 +7673,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1023,
+   "response_ms": 719,
    "domain_age_years": null,
    "price_floor": "$0.5",
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7671,9 +7694,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1023ms",
+    "detail": "HTTP 200 in 719ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7693,30 +7716,30 @@
     "LinkedIn"
    ],
    "services": 4113,
-   "response_ms": 741,
+   "response_ms": 695,
    "domain_age_years": 3.4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 81.6,
+   "score": 82.8,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 741ms",
+    "detail": "HTTP 200 in 695ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7733,26 +7756,29 @@
     "Facebook",
     "X"
    ],
-   "services": 4712,
-   "response_ms": 958,
+   "services": 4600,
+   "response_ms": 613,
    "domain_age_years": 1.9,
    "price_floor": null,
    "payments": [
     "PayPal",
     "Crypto",
-    "Cards"
+    "Cards",
+    "USDT",
+    "MoMo",
+    "PIX"
    ],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 68.8,
+   "score": 77.4,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -7761,16 +7787,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 958ms",
+    "detail": "HTTP 200 in 613ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7789,14 +7815,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 814,
+   "response_ms": 146,
    "domain_age_years": 3.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7804,15 +7830,23 @@
    "region": "Global",
    "script": "PerfectPanel",
    "score": null,
-   "risk_score": 40,
-   "operational": true,
-   "flags": [],
+   "risk_score": 55,
+   "operational": false,
+   "flags": [
+    {
+     "text": "Liveness probe: homepage blocked the crawler (bot wall) (HTTP 403), measured 2026-11-23",
+     "category": "stability",
+     "severity": "warning",
+     "date": "2026-11-23",
+     "resolved": false
+    }
+   ],
    "liveness": {
-    "state": "ok",
-    "reason": "http-ok",
-    "detail": "HTTP 200 in 814ms",
-    "http_status": 200,
-    "checked_at": "2026-11-09"
+    "state": "degraded",
+    "reason": "blocked",
+    "detail": "HTTP 403",
+    "http_status": 403,
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7832,7 +7866,7 @@
     "Spotify"
    ],
    "services": null,
-   "response_ms": 666,
+   "response_ms": 459,
    "domain_age_years": 2,
    "price_floor": null,
    "payments": [
@@ -7844,7 +7878,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7858,9 +7892,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 666ms",
+    "detail": "HTTP 200 in 459ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7888,7 +7922,7 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 1050,
+   "response_ms": 684,
    "domain_age_years": null,
    "price_floor": "$0.12",
    "payments": [
@@ -7898,7 +7932,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -7912,9 +7946,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1050ms",
+    "detail": "HTTP 200 in 684ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7938,30 +7972,30 @@
     "Threads"
    ],
    "services": 1000,
-   "response_ms": 847,
+   "response_ms": 660,
    "domain_age_years": 2.2,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 72.3,
+   "score": 77,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 847ms",
+    "detail": "HTTP 200 in 660ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -7987,21 +8021,21 @@
     "Threads"
    ],
    "services": 9900,
-   "response_ms": 970,
+   "response_ms": 697,
    "domain_age_years": 5.4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 84,
+   "score": 90.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -8010,16 +8044,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 970ms",
+    "detail": "HTTP 200 in 697ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8043,7 +8077,7 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 858,
+   "response_ms": 812,
    "domain_age_years": 9,
    "price_floor": null,
    "payments": [
@@ -8053,7 +8087,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8069,16 +8103,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 858ms",
+    "detail": "HTTP 200 in 812ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8100,7 +8134,7 @@
     "Snapchat"
    ],
    "services": 500,
-   "response_ms": 1366,
+   "response_ms": 613,
    "domain_age_years": 0.5,
    "price_floor": "$0.001",
    "payments": [
@@ -8112,23 +8146,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 48,
+   "score": 66.8,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1366ms",
+    "detail": "HTTP 200 in 613ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8150,7 +8184,7 @@
     "SoundCloud"
    ],
    "services": null,
-   "response_ms": 1091,
+   "response_ms": 598,
    "domain_age_years": 3.4,
    "price_floor": null,
    "payments": [
@@ -8159,7 +8193,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8173,9 +8207,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1091ms",
+    "detail": "HTTP 200 in 598ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8198,36 +8232,37 @@
     "SoundCloud",
     "Threads"
    ],
-   "services": 5065,
-   "response_ms": 282,
+   "services": 5213,
+   "response_ms": 97,
    "domain_age_years": 4.2,
    "price_floor": null,
    "payments": [
     "bKash",
     "Nagad",
     "Rocket",
-    "Crypto"
+    "Crypto",
+    "PayPal"
    ],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 89,
+   "score": 89.1,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 282ms",
+    "detail": "HTTP 200 in 97ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8255,7 +8290,7 @@
     "Threads"
    ],
    "services": 2018,
-   "response_ms": 809,
+   "response_ms": 1068,
    "domain_age_years": 4.5,
    "price_floor": null,
    "payments": [
@@ -8268,23 +8303,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 82,
+   "score": 75.5,
    "risk_score": 25,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 809ms",
+    "detail": "HTTP 200 in 1068ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8307,21 +8342,21 @@
     "LinkedIn"
    ],
    "services": 1102,
-   "response_ms": 1268,
+   "response_ms": 709,
    "domain_age_years": 1.5,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 59,
+   "score": 73,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -8330,16 +8365,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1268ms",
+    "detail": "HTTP 200 in 709ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8362,21 +8397,21 @@
     "Threads"
    ],
    "services": 2115,
-   "response_ms": 806,
+   "response_ms": 623,
    "domain_age_years": 6.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.6,
+   "score": 91.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -8385,16 +8420,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 806ms",
+    "detail": "HTTP 200 in 623ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8415,7 +8450,7 @@
     "LinkedIn"
    ],
    "services": null,
-   "response_ms": 757,
+   "response_ms": 64,
    "domain_age_years": 2,
    "price_floor": null,
    "payments": [
@@ -8424,7 +8459,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8432,15 +8467,23 @@
    "region": "Global",
    "script": "RentalPanel",
    "score": null,
-   "risk_score": 40,
-   "operational": true,
-   "flags": [],
+   "risk_score": 55,
+   "operational": false,
+   "flags": [
+    {
+     "text": "Liveness probe: homepage blocked the crawler (bot wall) (HTTP 403), measured 2026-11-23",
+     "category": "stability",
+     "severity": "warning",
+     "date": "2026-11-16",
+     "resolved": false
+    }
+   ],
    "liveness": {
-    "state": "ok",
-    "reason": "http-ok",
-    "detail": "HTTP 200 in 757ms",
-    "http_status": 200,
-    "checked_at": "2026-11-09"
+    "state": "degraded",
+    "reason": "blocked",
+    "detail": "HTTP 403",
+    "http_status": 403,
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8461,7 +8504,7 @@
     "Twitch"
    ],
    "services": 8146,
-   "response_ms": 893,
+   "response_ms": 591,
    "domain_age_years": 5.2,
    "price_floor": null,
    "payments": [
@@ -8471,14 +8514,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 85.2,
+   "score": 92.6,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -8487,16 +8530,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 893ms",
+    "detail": "HTTP 200 in 591ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8514,14 +8557,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 543,
+   "response_ms": 306,
    "domain_age_years": 0.3,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8535,9 +8578,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 543ms",
+    "detail": "HTTP 200 in 306ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8561,7 +8604,7 @@
     "Threads"
    ],
    "services": 5550,
-   "response_ms": 760,
+   "response_ms": 464,
    "domain_age_years": 4.6,
    "price_floor": null,
    "payments": [
@@ -8572,14 +8615,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 86.2,
+   "score": 90.2,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -8588,16 +8631,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 760ms",
+    "detail": "HTTP 200 in 464ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8621,8 +8664,8 @@
     "Pinterest",
     "SoundCloud"
    ],
-   "services": 5539,
-   "response_ms": 1070,
+   "services": 5450,
+   "response_ms": 696,
    "domain_age_years": 2.8,
    "price_floor": null,
    "payments": [
@@ -8636,14 +8679,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 73.6,
+   "score": 82.9,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -8652,16 +8695,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1070ms",
+    "detail": "HTTP 200 in 696ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8683,7 +8726,7 @@
     "Threads"
    ],
    "services": 3000,
-   "response_ms": 1146,
+   "response_ms": 711,
    "domain_age_years": 0.8,
    "price_floor": "$0.015",
    "payments": [
@@ -8698,14 +8741,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 60.7,
+   "score": 71.6,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -8714,16 +8757,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1146ms",
+    "detail": "HTTP 200 in 711ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8742,7 +8785,7 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 1226,
+   "response_ms": 698,
    "domain_age_years": 5.1,
    "price_floor": null,
    "payments": [
@@ -8751,7 +8794,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8767,16 +8810,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1226ms",
+    "detail": "HTTP 200 in 698ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8804,7 +8847,7 @@
     "Threads"
    ],
    "services": 1415,
-   "response_ms": 835,
+   "response_ms": 949,
    "domain_age_years": 6.5,
    "price_floor": null,
    "payments": [
@@ -8819,14 +8862,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 84.3,
+   "score": 81.4,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -8835,16 +8878,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 835ms",
+    "detail": "HTTP 200 in 949ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8864,7 +8907,7 @@
     "Spotify"
    ],
    "services": null,
-   "response_ms": 1017,
+   "response_ms": 647,
    "domain_age_years": 11.2,
    "price_floor": null,
    "payments": [
@@ -8874,7 +8917,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8888,9 +8931,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1017ms",
+    "detail": "HTTP 200 in 647ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8917,7 +8960,7 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 855,
+   "response_ms": 693,
    "domain_age_years": 0.2,
    "price_floor": null,
    "payments": [
@@ -8931,7 +8974,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -8945,9 +8988,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 855ms",
+    "detail": "HTTP 200 in 693ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -8969,7 +9012,7 @@
     "Pinterest"
    ],
    "services": 3367,
-   "response_ms": 805,
+   "response_ms": 483,
    "domain_age_years": 0.6,
    "price_floor": null,
    "payments": [
@@ -8982,14 +9025,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 68.1,
+   "score": 73.2,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -8998,16 +9041,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 805ms",
+    "detail": "HTTP 200 in 483ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9024,7 +9067,7 @@
     "Telegram"
    ],
    "services": 1196,
-   "response_ms": 726,
+   "response_ms": 500,
    "domain_age_years": 0.3,
    "price_floor": "$0.0018",
    "payments": [
@@ -9033,23 +9076,23 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": null,
-   "score": 59.6,
+   "score": 62.7,
    "risk_score": 20,
    "operational": true,
    "flags": [],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 726ms",
+    "detail": "HTTP 200 in 500ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9076,7 +9119,7 @@
     "SoundCloud"
    ],
    "services": 965,
-   "response_ms": 847,
+   "response_ms": 506,
    "domain_age_years": 5.9,
    "price_floor": null,
    "payments": [
@@ -9088,14 +9131,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 81.9,
+   "score": 88,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -9104,16 +9147,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 847ms",
+    "detail": "HTTP 200 in 506ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9130,21 +9173,21 @@
     "Telegram"
    ],
    "services": 5709,
-   "response_ms": 742,
+   "response_ms": 749,
    "domain_age_years": 3.8,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 79.8,
+   "score": 79.7,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9153,16 +9196,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 742ms",
+    "detail": "HTTP 200 in 749ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9189,7 +9232,7 @@
     "Threads"
    ],
    "services": 690,
-   "response_ms": 977,
+   "response_ms": 557,
    "domain_age_years": 2.2,
    "price_floor": null,
    "payments": [
@@ -9198,14 +9241,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 68.1,
+   "score": 77.5,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9214,16 +9257,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 977ms",
+    "detail": "HTTP 200 in 557ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9248,21 +9291,21 @@
     "Pinterest"
    ],
    "services": 2499,
-   "response_ms": 1272,
+   "response_ms": 796,
    "domain_age_years": 4.4,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 70.8,
+   "score": 82.7,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9271,16 +9314,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1272ms",
+    "detail": "HTTP 200 in 796ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9307,7 +9350,7 @@
     "Threads"
    ],
    "services": null,
-   "response_ms": 692,
+   "response_ms": 604,
    "domain_age_years": 12.5,
    "price_floor": null,
    "payments": [
@@ -9318,7 +9361,7 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -9332,9 +9375,9 @@
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 692ms",
+    "detail": "HTTP 200 in 604ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9351,21 +9394,21 @@
     "Telegram"
    ],
    "services": 812,
-   "response_ms": 982,
+   "response_ms": 619,
    "domain_age_years": 3.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 66.5,
+   "score": 75.6,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9374,16 +9417,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 982ms",
+    "detail": "HTTP 200 in 619ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9402,14 +9445,14 @@
     "Telegram"
    ],
    "services": null,
-   "response_ms": 951,
+   "response_ms": 661,
    "domain_age_years": 1.2,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "pending",
@@ -9425,16 +9468,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 951ms",
+    "detail": "HTTP 200 in 661ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9462,7 +9505,7 @@
     "Threads"
    ],
    "services": 2730,
-   "response_ms": 1074,
+   "response_ms": 648,
    "domain_age_years": 4.6,
    "price_floor": null,
    "payments": [
@@ -9476,14 +9519,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 76.4,
+   "score": 87.1,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9492,16 +9535,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 1074ms",
+    "detail": "HTTP 200 in 648ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9529,7 +9572,7 @@
     "Threads"
    ],
    "services": 4902,
-   "response_ms": 854,
+   "response_ms": 815,
    "domain_age_years": 2.9,
    "price_floor": null,
    "payments": [
@@ -9538,14 +9581,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 79,
+   "score": 80,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9554,16 +9597,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 854ms",
+    "detail": "HTTP 200 in 815ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9581,7 +9624,7 @@
     "Reddit"
    ],
    "services": 738,
-   "response_ms": 713,
+   "response_ms": 757,
    "domain_age_years": 4.1,
    "price_floor": null,
    "payments": [
@@ -9591,14 +9634,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "YouTube",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 76.9,
+   "score": 75.8,
    "risk_score": 25,
    "operational": true,
    "flags": [
@@ -9607,16 +9650,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 713ms",
+    "detail": "HTTP 200 in 757ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9642,21 +9685,21 @@
     "SoundCloud"
    ],
    "services": 1975,
-   "response_ms": 901,
+   "response_ms": 1003,
    "domain_age_years": 6.6,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 83.7,
+   "score": 81.1,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -9665,16 +9708,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 901ms",
+    "detail": "HTTP 200 in 1003ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9702,7 +9745,7 @@
     "Threads"
    ],
    "services": 5408,
-   "response_ms": 768,
+   "response_ms": 540,
    "domain_age_years": null,
    "price_floor": null,
    "payments": [
@@ -9713,14 +9756,14 @@
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "Global",
    "script": "PerfectPanel",
-   "score": 64.4,
+   "score": 68.6,
    "risk_score": 30,
    "operational": true,
    "flags": [
@@ -9729,16 +9772,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 768ms",
+    "detail": "HTTP 200 in 540ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
@@ -9764,21 +9807,21 @@
     "Threads"
    ],
    "services": 2208,
-   "response_ms": 717,
+   "response_ms": 572,
    "domain_age_years": 5.1,
    "price_floor": null,
    "payments": [],
    "refill": null,
    "api": null,
    "verified": false,
-   "verified_on": "2026-11-09",
+   "verified_on": "2026-11-23",
    "boost": null,
    "owned": false,
    "data_quality": "full",
    "focus": "All-round",
    "region": "India",
    "script": "PerfectPanel",
-   "score": 85.8,
+   "score": 88.8,
    "risk_score": 20,
    "operational": true,
    "flags": [
@@ -9787,16 +9830,16 @@
      "category": "stability",
      "severity": "warning",
      "date": "2026-10-22",
-     "resolvedDate": "2026-11-09",
+     "resolvedDate": "2026-11-23",
      "resolved": true
     }
    ],
    "liveness": {
     "state": "ok",
     "reason": "http-ok",
-    "detail": "HTTP 200 in 717ms",
+    "detail": "HTTP 200 in 572ms",
     "http_status": 200,
-    "checked_at": "2026-11-09"
+    "checked_at": "2026-11-23"
    },
    "unconfirmed_failure": null,
    "client_only_block": null
