@@ -24,6 +24,7 @@ models. No API key. CORS open. CC BY 4.0.
 | `data/panels.csv` | Same data, flat CSV |
 | `data/stats.json` | Derived stats (score distribution, latency, platform counts) |
 | `data/snapshots/` | Dated snapshot of every pull |
+| `data/probes/` | Dated snapshot of the probe results for the fastest-measured rows (at most 60). `source` says whether they were measured live (`PROBE_TOKEN` configured) or read from the site's D1 probe cache (`source: cache`, with `probed_at` the cache's own date) |
 | `SCHEMA.md` | Every field documented |
 | `meta.json` | Refresh timestamp for badges |
 | Live API | `https://smmscout.com/api/panels.json` |
@@ -144,6 +145,34 @@ this README and in `docs/index.html` are derived, not hand-written: `refresh.yml
 `scripts/sync-claims.mjs` against `data/panels.json` before its consistency gate, and
 `verify.yml` fails a branch whose counts do not match the dataset. The job needs
 nothing but `node` — no `npm install`.
+
+### Probe snapshots (`data/probes/`)
+
+The pull also writes `data/probes/probes-<pull date>.json` via
+`scripts/snapshot-probes.mjs`, which has two sources and records which one answered:
+
+| | |
+|---|---|
+| `PROBE_TOKEN` repo secret set | live bulk `GET /api/probe?limit=60` with `x-probe-token` — rows measured during the run, `source: "live"` |
+| unset | the token-free cached read `GET /api/probe?cached=1&limit=60` (D1 only, no outbound request), `source: "cache"`, and `probed_at` is the date of the cache's own measurement |
+
+The bulk probe is behind `x-probe-token` (`functions/api/probe.ts` in
+[`smmscout`](https://github.com/RelayStack/smmscout), commit `2ebbe53`) because it
+re-measures up to the 60 targets × 6 outbound requests (the probe's own cap, not the
+dataset size). The same secret must therefore be a
+Pages variable in `smmscout` **and** a repo secret here; `smmscout`'s own
+`weekly-maintenance.yml` skips its probe refresh with a `::warning::` when it is missing,
+which is why an unset token leaves the cache frozen at its last measurement rather than
+erroring.
+
+Both paths fail the step when they cannot be read (a 401/403, any other non-200, an
+unreachable host, or an empty result set) and a `source: "cache"` file more than 8 days
+old raises `::warning title=Probe cache stale::`. `scripts/snapshot-probes.test.mjs`
+pins that in `verify.yml`. A snapshot step that cannot fail is how `data/probes/` came to
+be frozen for five weeks on green runs: from **2026-11-10 to 2026-12-07** the bulk
+endpoint answered 401 with no token sent, nothing was written, and nothing went red. Those
+five weeks have **no snapshot files and no backfill** — the measurements do not exist and
+will not be invented; `data/probes/` resumes with the next pull.
 
 ## 📜 License
 

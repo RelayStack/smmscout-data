@@ -3,6 +3,21 @@
 Tracked on the site: https://smmscout.com/updates/
 
 ## 2026-12-07
+- **Probe snapshots resume, and a failed one is now red.** `data/probes/` had been
+  frozen since `probes-2026-11-03.json`: from the 2026-11-10 scheduled run onward the
+  bulk `GET /api/probe?limit=60` answered `401 bulk probe requires x-probe-token`
+  (the guard shipped in `smmscout` commit `2ebbe53` on 2026-11-03), and the step read
+  `curl -sf ... || true` plus an `except` that only printed — so it wrote nothing and
+  the run stayed green for seven pulls.
+  `scripts/snapshot-probes.mjs` replaces that block: it sends `x-probe-token` when a
+  `PROBE_TOKEN` repo secret exists, otherwise uses the token-free cached read
+  (`?cached=1`, D1-only, same 60 targets) and records which source answered in the
+  file; a 401/403, any other non-200, an unreachable endpoint, or an empty result set
+  now fails the step, and a cache more than 8 days old raises
+  `::warning title=Probe cache stale::`. `scripts/snapshot-probes.test.mjs` pins all
+  of that in `verify.yml` (18 assertions, no network, no `npm`).
+  The 2026-11-10 → 2026-12-07 gap has **no files and no backfill**: those measurements
+  were never taken.
 - **The published panel count is derived from the dataset, not hand-written.** The
   2026-12-01 scheduled `refresh` (run 46613378791) pulled 194 panels correctly and then
   died on its own consistency gate — 9 "… claims 193 but the dataset has 194 panels"

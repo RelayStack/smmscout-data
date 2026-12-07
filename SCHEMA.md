@@ -105,3 +105,22 @@ comparable.
 — `platforms` is `|`-joined, `flags` is `;`-joined flag text, and the richer
 fields (`liveness`, `operational`, `risk_score`, `payments`, `domain_age_years`)
 live in `data/panels.json` and the live API.
+
+## Probe snapshots (`data/probes/probes-<YYYY-MM-DD>.json`)
+
+One file per pull, written by `scripts/snapshot-probes.mjs`. The rows are the
+site's own probe of the fastest-measured rows, at most 60 — the same target set
+and order the bulk `GET /api/probe` uses.
+
+| Field | Meaning |
+|---|---|
+| `pulled_at` | When this file was written (ISO-8601, UTC) |
+| `source` | `live` — measured during this pull (`PROBE_TOKEN` was configured); `cache` — read from the site's D1 probe cache, so `probed_at` may predate `pulled_at` |
+| `probed_at` | When the measurements in `results` were taken. On `source: "cache"` this is the cache row's date, not the pull date — always age the rows by this field |
+| `endpoint`, `limit` | The URL base and target count used |
+| `count` | `results.length` |
+| `results[]` | `domain`; `latency_ms` (`null` when no answer); `http_status` (`0` = no answer, not a refusal); `endpoint` and `mismatch` on the live path only; `auth` (`true` for 401/403/429 — an auth-gated API is proof of life) |
+
+A date with no file is a date with no measurement: the 2026-11-10 → 2026-12-07
+Monday pulls produced nothing (the bulk endpoint answered 401 and the old step
+swallowed it) and those files were not synthesised.
