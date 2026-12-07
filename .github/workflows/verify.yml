@@ -35,3 +35,8 @@ jobs:
           fi
       - name: Consistency (meta.json, CSV rows, published panel counts)
         run: node scripts/verify-consistency.mjs --report
+      - name: Published panel counts are derived from the dataset
+        # A hand-edited count that happens to match today still wedges the next growth
+        # spurt. Fail here, on the PR, rather than on the bot refresh that cannot open
+        # a PR: refresh.yml runs scripts/sync-claims.mjs before its own gate.
+        run: node scripts/sync-claims.mjs --check

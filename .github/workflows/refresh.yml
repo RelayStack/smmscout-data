@@ -94,6 +94,15 @@ jobs:
         run: |
           node scripts/validate.mjs
           node scripts/stats.mjs
+      - name: Reconcile published panel counts with the dataset
+        # The count is derived, not hand-written. Every growth spurt used to leave the
+        # README badge/prose and docs/index.html at the previous number, and on
+        # 2026-12-01 that wedged the whole refresh for a week: the pull itself was fine
+        # (194 panels, data_built_at advanced) but 9 `REFUSING: ... claims 193 ...`
+        # lines failed the gate below, so the mirror kept publishing 2026-11-30 scores
+        # and never grew 7xsmm-com. Rewrite the count phrases from data/panels.json
+        # here; the consistency gate stays as the independent check on this rewrite.
+        run: node scripts/sync-claims.mjs
       - name: Consistency gate (meta.json, CSV parity, published panel counts)
         # A commit pushed with the job's own GITHUB_TOKEN does NOT trigger
         # verify.yml, so this workflow's refreshes were the one ungated write path:
