@@ -51,7 +51,7 @@ smmrise-com,SMMRise,smmrise.com,https://smmscout.com/panels/smmrise-com/,Instagr
 hepsisosyal-com,HepsiSosyal,hepsisosyal.com,https://smmscout.com/panels/hepsisosyal-com/,Instagram|TikTok|YouTube|Facebook|X|Telegram,4169,601,False,,"Liveness probe: homepage returned a server error (HTTP 502), measured 2026-10-22",92.7
 prm4u-com,PRM4U,prm4u.com,https://smmscout.com/panels/prm4u-com/,Instagram|TikTok|YouTube|Facebook|X|Telegram|Spotify|Twitch|Reddit|Discord|Threads,4983,784,False,,,92.6
 ezkify-com,Ezkify,ezkify.com,https://smmscout.com/panels/ezkify-com/,Instagram|TikTok|YouTube|Facebook|X|Telegram|Spotify,8700,517,True,featured,,105.1
-smmize-com,Smmize,smmize.com,https://smmscout.com/panels/smmize-com/,Instagram|TikTok|YouTube|Telegram|Spotify|Twitch|X|Facebook|LinkedIn|Pinterest|SoundCloud|Snapchat,643,296,True,,,97.6
+smmize-com,Smmize,smmize.com,https://smmscout.com/panels/smmize-com/,Instagram|TikTok|YouTube|Telegram|Spotify|Twitch|X|Facebook|LinkedIn|Pinterest|SoundCloud|Snapchat,628,333,True,,,97.6
 addfans-org,AddFans,addfans.org,https://smmscout.com/panels/addfans-org/,Instagram|TikTok|YouTube|Facebook|X|Telegram,,,False,,"Liveness probe: no DNS record (NXDOMAIN) (NXDOMAIN on the host resolver + DoH), measured 2026-11-30",
 addfanslikes-com,AddFansLikes,addfanslikes.com,https://smmscout.com/panels/addfanslikes-com/,Instagram|TikTok|YouTube|Facebook|X|Telegram,,743,False,,,
 addliked-com,AddLiked,addliked.com,https://smmscout.com/panels/addliked-com/,Instagram|TikTok|YouTube|Facebook|X|Telegram,,456,False,,,
