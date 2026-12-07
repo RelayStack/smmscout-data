@@ -1,12 +1,12 @@
 # SMMScout Open Data — Free SMM Panel Dataset & API
 
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue)
-![Panels](https://img.shields.io/badge/panels-193-orange)
+![Panels](https://img.shields.io/badge/panels-194-orange)
 ![Refresh](https://img.shields.io/badge/refresh-weekly-green)
 ![API](https://img.shields.io/badge/API-free%20%2F%20no%20key-important)
 ![Updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRelayStack%2Fsmmscout-data%2Fmain%2Fmeta.json)
 
-The **SMMScout dataset** is a free, open collection of SMM panel data: 193 SMM
+The **SMMScout dataset** is a free, open collection of SMM panel data: 194 SMM
 panels with Scout Scores, measured API latency, service counts, payment methods,
 verification status and dated flags — served as JSON and CSV and refreshed
 automatically every week. It answers the question most panel rankings avoid:
