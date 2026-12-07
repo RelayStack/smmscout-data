@@ -26,6 +26,15 @@ jobs:
           node-version: 22
       - name: Validate dataset (formula, CSV parity, risk_score range)
         run: node scripts/validate.mjs
+      - name: Probe snapshot step can fail
+        # The snapshot step is only worth anything if a failed pull is red. It
+        # was not: from 2026-11-10 the bulk probe answered 401, `curl -sf ... ||
+        # true` wrote nothing, the except branch printed, and data/probes/ froze
+        # for five weeks on green runs (kanban t_d8be10b3). This drives
+        # scripts/snapshot-probes.mjs against a local stub for 401 / 404 /
+        # unreachable / empty / cached / stale-cache / token, and asserts the
+        # exit codes. No network, no npm.
+        run: node scripts/snapshot-probes.test.mjs
       - name: Derived stats are regenerated and committed
         run: |
           node scripts/stats.mjs

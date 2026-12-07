@@ -55,16 +55,19 @@ jobs:
           json.dump(meta, open('meta.json', 'w'))
           print('rebuilt at', date)
           PY
-          curl -sf "https://smmscout.com/api/probe?limit=60&r=$(date +%s)" -o /tmp/probes.json || true
-          python3 - <<'PY'
-          import json, os
-          try:
-              p = json.load(open('/tmp/probes.json'))
-              date = __import__('datetime').date.today().isoformat()
-              json.dump(p.get('results', []), open(f'data/probes/probes-{date}.json', 'w'), indent=1)
-          except Exception as e:
-              print('probe snapshot skipped:', e)
-          PY
+          # The snapshot must not be a green no-op: `curl ... || true` + a bare
+          # `print()` in an except hid a 401 from 2026-11-10 to 2026-12-07 and
+          # froze data/probes/ for five weeks. scripts/snapshot-probes.mjs fails
+          # the step when the endpoint cannot be read, and with no PROBE_TOKEN it
+          # falls back to the token-free cached read (?cached=1, D1 only) and
+          # records that source in the file.
+          node scripts/snapshot-probes.mjs
+        env:
+          # Same shared secret as the Pages `PROBE_TOKEN` variable in
+          # RelayStack/smmscout. Unset is supported (cached read, one
+          # ::warning:: naming the cache's measurement date); set means the
+          # weekly run measures live.
+          PROBE_TOKEN: ${{ secrets.PROBE_TOKEN }}
       # A mirror run that fires before the source refreshed re-publishes the build it
       # already had: no diff, "no changes", green — the silent staleness that hid the
       # ordering bug for weeks. State which build was mirrored on every run, and flag it
