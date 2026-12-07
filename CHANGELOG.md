@@ -5,9 +5,11 @@ Tracked on the site: https://smmscout.com/updates/
 ## 2026-12-07
 - **The published panel count is derived from the dataset, not hand-written.** The
   2026-12-01 scheduled `refresh` (run 46613378791) pulled 194 panels correctly and then
-  died on its own consistency gate — 9 `REFUSING: … claims 193 but the dataset has 194
-  panels` lines across `README.md` and `docs/index.html` — so the mirror kept publishing
-  the 2026-11-30 build for six days: 193 rows, no `7xsmm-com`, ~50 stale scores. Nothing
+  died on its own consistency gate — 9 "… claims 193 but the dataset has 194 panels"
+  lines across `README.md` and `docs/index.html` — so the mirror kept publishing
+  the 2026-11-30 build for six days: 193 rows, no `7xsmm-com`, and — comparing that
+  frozen build with the 2026-12-07T08:43:03.477Z pull on the day of the fix — 81 of its
+  193 published scores differing from live. Nothing
   self-heals that: the count was human copy, and the gate that catches it runs *inside*
   the job it fails.
   `scripts/sync-claims.mjs` now rewrites the count phrases (`N SMM panels`, the
