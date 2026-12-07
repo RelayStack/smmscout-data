@@ -3,10 +3,10 @@
 // The mirror publishes the panel count in prose and in a badge / JSON-LD block across
 // README.md and docs/index.html. It was hand-written, so every growth spurt silently
 // rotted it: 106 -> 129 (2026-08) shipped because verify.yml never runs on a bot push,
-// and 193 -> 194 (2026-12-01) wedged the whole refresh behind 9 REFUSING lines even
-// though the pull itself was fine. Rewriting the claims from the dataset here means the
-// count can only be wrong if this script is, and verify-consistency.mjs still runs
-// afterwards as the independent check.
+// and 193 -> 194 (2026-12-01) wedged the whole refresh behind 9 "claims 193 but the dataset
+// has 194 panels" lines even though the pull itself was fine. Rewriting the claims from the
+// dataset here means the count can only be wrong if this script is, and verify-consistency.mjs
+// still runs afterwards as the independent check.
 //
 // Only count-shaped claims are rewritten. The leaderboard table and every other dated
 // number in the copy are untouched: they carry scores/services/latency, and a blind
