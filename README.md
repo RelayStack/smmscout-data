@@ -139,7 +139,10 @@ Every push and pull request is checked by `.github/workflows/verify.yml`, so a
 dataset committed by hand cannot ship inconsistent with its derived files: the
 published formula is recomputed for every row, `data/stats.json` must equal what
 `scripts/stats.mjs` derives from the committed `data/panels.json`, and `meta.json`,
-`data/panels.csv` and the published panel counts must all agree. The job needs
+`data/panels.csv` and the published panel counts must all agree. The panel counts in
+this README and in `docs/index.html` are derived, not hand-written: `refresh.yml` runs
+`scripts/sync-claims.mjs` against `data/panels.json` before its consistency gate, and
+`verify.yml` fails a branch whose counts do not match the dataset. The job needs
 nothing but `node` — no `npm install`.
 
 ## 📜 License

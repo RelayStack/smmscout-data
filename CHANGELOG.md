@@ -2,6 +2,25 @@
 
 Tracked on the site: https://smmscout.com/updates/
 
+## 2026-12-07
+- **The published panel count is derived from the dataset, not hand-written.** The
+  2026-12-01 scheduled `refresh` (run 46613378791) pulled 194 panels correctly and then
+  died on its own consistency gate — 9 `REFUSING: … claims 193 but the dataset has 194
+  panels` lines across `README.md` and `docs/index.html` — so the mirror kept publishing
+  the 2026-11-30 build for six days: 193 rows, no `7xsmm-com`, ~50 stale scores. Nothing
+  self-heals that: the count was human copy, and the gate that catches it runs *inside*
+  the job it fails.
+  `scripts/sync-claims.mjs` now rewrites the count phrases (`N SMM panels`, the
+  `panels-N-` badge segment, `"panels": N`) from `data/panels.json`; `refresh.yml` runs
+  it before its consistency gate, and `verify.yml` runs it with `--check` so a branch
+  that hand-edits a count fails on the PR instead of on the bot refresh. The gate itself
+  is unchanged — it is the independent check on the rewrite, and subset phrases ("the 10
+  panels with the most services") are still excluded exactly as it excludes them.
+- Ghost of the same bug: the 2026-10-19 growth spurt (129 -> 193) shipped with stale
+  claims because `verify.yml` never runs on a `GITHUB_TOKEN` push. The 2026-10-26 entry
+  below fixed the *detection*; this fixes the *cause*, so the third growth spurt cannot
+  repeat either incident.
+
 ## 2026-10-26
 - **Catch-up refresh after the source's false-liveness recovery.** The mirror had been
   stuck on the 2026-10-19 pull: the source's 2026-10-22 weekly run published 77
