@@ -61,11 +61,11 @@ print(df.sort_values("services", ascending=False).head(5))
 
 | # | Panel | Domain | Score | Services | API (ms) | Verified |
 |---|---|---|---|---|---|---|
-| 1 | Ezkify | ezkify.com | 105.1 | 8,700 | 552 | yes |
+| 1 | Ezkify | ezkify.com | 105.1 | 8,700 | 517 | yes |
 | 2 | Smmize | smmize.com | 97.6 | 643 | 296 | yes |
-| 3 | BulkProvider | bulkprovider.com | 97.5 | 12,000 | 588 | no |
-| 4 | SocialPanel24 | socialpanel24.com | 96.4 | 5,964 | 547 | no |
-| 5 | InstantPanel | instantpanel.net | 96.1 | 5,389 | 456 | no |
+| 3 | BulkProvider | bulkprovider.com | 97.5 | 12,000 | 573 | no |
+| 4 | JustAnotherPanel | justanotherpanel.com | 96.9 | 5,798 | 671 | no |
+| 5 | SocialPanel24 | socialpanel24.com | 96.4 | 5,964 | 508 | no |
 
 Full interactive table: **[SMM panel data explorer](https://relaystack.github.io/smmscout-data/)**
 (GitHub Pages) or the [live directory](https://smmscout.com/panels/).
@@ -77,7 +77,7 @@ the identical formula and their numbers are **not adjustable**:
 
 | Panel | Role | Score | Why the numbers are trustworthy |
 |---|---|---|---|
-| **Ezkify** (ezkify.com) | Retail panel | 105.1/125 · #1 | 8,700 services, 552ms API, verified; score drops would be published too |
+| **Ezkify** (ezkify.com) | Retail panel | 105.1/125 · #1 | 8,700 services, 517ms API, verified; score drops would be published too |
 | **Smmize** (smmize.com) | Wholesale provider | 97.6/125 · #2 | 643 services, 296ms API, 12 platforms, verified |
 
 Both panels carry `"owned": true` in the data, and the site documents that no
